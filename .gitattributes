@@ -1,2 +1,18 @@
-# Auto detect text files and perform LF normalization
+# Auto detec# Normalizar finais de linha
 * text=auto
+
+# Ficheiros HTML, CSS, JS e PHP
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+*.php  text eol=lf
+
+# Ficheiros Markdown
+*.md text eol=lf
+
+# Ficheiros de imagem
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
